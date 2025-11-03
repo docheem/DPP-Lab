@@ -1,0 +1,12 @@
+{
+  "name": "DPP Cloud Lab",
+  "image": "mcr.microsoft.com/devcontainers/java:17-node-bullseye",
+  "features": {
+    "docker-in-docker": "latest",
+    "ghcr.io/devcontainers/features/git:1": {},
+    "ghcr.io/devcontainers/features/postman:1": {}
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y curl unzip && curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash - && sudo apt-get install -y nodejs && npm install -g @cheqd/did-cli"
+}
+
+
